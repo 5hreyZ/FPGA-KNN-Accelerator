@@ -1,2 +1,2 @@
 # FPGA-KNN-Accelerator
-Hardware-efficient k-Nearest Neighbor (kNN) inference accelerator implemented in Verilog HDL.  Supports Euclidean, Manhattan, and Chebyshev distance metrics with FPGA synthesis, functional verification, and power-performance analysis for real-time AI applications.
+RTL-based kNN inference accelerator designed in Verilog with support for Euclidean, Manhattan, and Chebyshev distance metrics. Includes FPGA synthesis, functional and post-implementation simulation, and detailed area, power, and performance trade-off analysis for hardware-aware AI.
